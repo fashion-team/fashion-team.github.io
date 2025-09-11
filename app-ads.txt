@@ -4,6 +4,8 @@ facebook.com, 1953763124938106, DIRECT, c3e20eee3f780d68
 google.com, pub-7171269809080077, DIRECT, f08c47fec0942fa0
 google.com, pub-1801408216613473, DIRECT, f08c47fec0942fa0
 indexexchange.com, 191497, RESELLER, 50b1c356f2c5c8fc
+#Premium Programmatic Demand by publisher@greedygame.com
+google.com,pub-4686405784285870,reseller,f08c47fec0942fa0
 rubiconproject.com, 26510, RESELLER, 0bfd66d529a55807
 33across.com,0015a00002egvRSAAY,RESELLER,bbea06d9c4d2853c
 media.net,8CU12AQ1Y,RESELLER
